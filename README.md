@@ -1,5 +1,7 @@
 # enkerli-swift
 
+> **Status, December 2026: parked and archived.** This foundation tried whether one Swift package (theory, the pattern format, a SwiftUI kit, an AU shell with a C++ kernel) could carry a whole family of AUv3 plugins. Nine were built on it in two days, so it could. `GAPS.md` keeps what was left to build or decide. The Swift line (`enkerli-swift` and the plugins built on it) was written on 5 and 6 September 2026 and parked on 13 December 2026, while the suite's plugin work went on in its JUCE and DPF builds. The repository itself doesn't record why work stopped after September.
+
 The Swift foundation the suite's native AUv3 plug-ins stand on: chord theory,
 the pattern interchange format, a SwiftUI kit, and the AU shell with its C++
 kernel. Six targets, stacked, with the compiler enforcing the stacking.
